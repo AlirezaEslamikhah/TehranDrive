@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.osm.pbf
+*.pyc
+__pycache__/
