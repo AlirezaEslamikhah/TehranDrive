@@ -1,0 +1,21 @@
+{
+  "name": "tehran-drive",
+  "description": "Explore central Tehran in a 3D browser driving game with 44 vehicles, streets mapped from OpenStreetMap, and a four-chapter story. Play offline in Persian or English.",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tools/test.mjs"
+  },
+  "dependencies": {
+    "lucide": "0.468.0",
+    "three": "0.180.0",
+    "cannon-es": "0.20.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "@fontsource-variable/vazirmatn": "5.3.1",
+    "@fontsource/barlow-condensed": "5.3.1"
+  }
+}
